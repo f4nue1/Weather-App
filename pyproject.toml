@@ -1,0 +1,9 @@
+[project]
+name = "weather"
+version = "0.1.0"
+requires-python = ">=3.9"
+dependencies = [
+    "pyqt5>=5.15.11",
+    "requests>=2.32.5",
+    "urllib3==1.26.18",
+]
